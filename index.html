@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dallas Cowboys Defensive Rankings (2020-2025)</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">Dallas Cowboys Defensive Rankings</h1>
+            <h2 class="subtitle">(2020-2025)</h2>
+            <p class="description">Tracking total defense ranking among 32 NFL teams • Lower rank = Better performance</p>
+        </header>
+
+        <div class="season-controls">
+            <h3>Season Selection</h3>
+            <div class="season-toggles">
+                <button class="season-btn active" data-season="2020">
+                    <span class="season-year">2020</span>
+                    <span class="season-rank">#23</span>
+                </button>
+                <button class="season-btn active" data-season="2021">
+                    <span class="season-year">2021</span>
+                    <span class="season-rank">#7</span>
+                </button>
+                <button class="season-btn active" data-season="2022">
+                    <span class="season-year">2022</span>
+                    <span class="season-rank">#11</span>
+                </button>
+                <button class="season-btn active" data-season="2023">
+                    <span class="season-year">2023</span>
+                    <span class="season-rank">#7</span>
+                </button>
+                <button class="season-btn active" data-season="2024">
+                    <span class="season-year">2024</span>
+                    <span class="season-rank">#25</span>
+                </button>
+                <button class="season-btn active current-season" data-season="2025">
+                    <span class="season-year">2025</span>
+                    <span class="season-rank">#32*</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="defensiveChart" width="800" height="400"></canvas>
+        </div>
+
+        <div class="season-summary">
+            <h3>Season Performance Summary</h3>
+            <div class="summary-grid">
+                <div class="summary-card season-2020">
+                    <h4>2020 Season</h4>
+                    <div class="final-rank">#23 Final Rank</div>
+                    <p>Struggling defensive season</p>
+                    <div class="trend-indicator down">↓ Poor Performance</div>
+                </div>
+                <div class="summary-card season-2021">
+                    <h4>2021 Season</h4>
+                    <div class="final-rank">#7 Final Rank</div>
+                    <p>Great pass defense, poor run defense</p>
+                    <div class="trend-indicator up">↑ Major Improvement</div>
+                </div>
+                <div class="summary-card season-2022">
+                    <h4>2022 Season</h4>
+                    <div class="final-rank">#11 Final Rank</div>
+                    <p>Above average defensive performance</p>
+                    <div class="trend-indicator down">↓ Slight Decline</div>
+                </div>
+                <div class="summary-card season-2023">
+                    <h4>2023 Season</h4>
+                    <div class="final-rank">#7 Final Rank</div>
+                    <p>Strong defensive year, top 10 performance</p>
+                    <div class="trend-indicator up">↑ Back to Elite</div>
+                </div>
+                <div class="summary-card season-2024">
+                    <h4>2024 Season</h4>
+                    <div class="final-rank">#25 Final Rank</div>
+                    <p>Major regression from 2023</p>
+                    <div class="trend-indicator down">↓ Significant Drop</div>
+                </div>
+                <div class="summary-card season-2025 current">
+                    <h4>2025 Season</h4>
+                    <div class="final-rank">#32 Current Rank</div>
+                    <p>Worst defensive performance, on pace for NFL records</p>
+                    <div class="trend-indicator down critical">↓ Historic Low</div>
+                    <div class="status-badge">IN PROGRESS</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="season-details">
+            <h3>Detailed Season Analysis</h3>
+            <div class="detail-panels">
+                <div class="detail-panel" data-season="2020">
+                    <div class="detail-header">
+                        <div>
+                            <h4>2020 Season</h4>
+                            <div class="rank-badge">#23 Final Rank</div>
+                        </div>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="detail-content">
+                        <div class="coordinator-info">
+                            <h5>Defensive Coordinator</h5>
+                            <div class="coordinator-name">Mike Nolan</div>
+                            <p>Former 49ers HC, attempted complex new system</p>
+                        </div>
+                        <div class="performance-summary">
+                            <h5>Season Performance</h5>
+                            <p>Disaster - allowed franchise-record 473 points, 31st in rush defense</p>
+                        </div>
+                        <div class="defensive-scheme failed">
+                            <h5>Defensive Scheme Analysis</h5>
+                            <div class="scheme-grid">
+                                <div class="scheme-item">
+                                    <h6>Base Formation</h6>
+                                    <p>Mixed 4-3/3-4 multiple front</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Philosophy</h6>
+                                    <p>Complex, swarming mentality with multiple looks</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Coverage Style</h6>
+                                    <p>Overly complex system blending multiple philosophies</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Key Features</h6>
+                                    <p>Double A-gap blitzes, three-man line concepts, excessive complexity</p>
+                                </div>
+                            </div>
+                            <div class="scheme-analysis">
+                                <h6>Scheme Analysis</h6>
+                                <p>Failed attempt to be more complex than Rod Marinelli's simple system</p>
+                                <div class="scheme-success-badge failed">FAILED SCHEME</div>
+                            </div>
+                        </div>
+                        <div class="player-ratings">
+                            <div class="player-card highest">
+                                <h6>Highest Rated Player</h6>
+                                <div class="player-name">DeMarcus Lawrence</div>
+                                <div class="player-position">EDGE/DE</div>
+                                <div class="pff-grade">78.5 PFF Grade</div>
+                                <div class="player-note">Steady veteran presence despite team struggles, reliable run stopper</div>
+                            </div>
+                            <div class="player-card lowest">
+                                <h6>Lowest Rated Player</h6>
+                                <div class="player-name">Aldon Smith</div>
+                                <div class="player-position">EDGE/DE</div>
+                                <div class="pff-grade">38.9 PFF Grade</div>
+                                <div class="player-note">Comeback attempt failed, poor discipline and technique issues</div>
+                            </div>
+                        </div>
+                        <div class="key-context">
+                            <h5>Key Context</h5>
+                            <p>Worst defensive season in franchise history, led to Nolan's firing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-panel" data-season="2021">
+                    <div class="detail-header">
+                        <div>
+                            <h4>2021 Season</h4>
+                            <div class="rank-badge">#7 Final Rank</div>
+                        </div>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="detail-content">
+                        <div class="coordinator-info">
+                            <h5>Defensive Coordinator</h5>
+                            <div class="coordinator-name">Dan Quinn</div>
+                            <p>First year replacing Mike Nolan, implementing new system</p>
+                        </div>
+                        <div class="performance-summary">
+                            <h5>Season Performance</h5>
+                            <p>Excellent turnaround - 7th in total defense, led NFL with 34 takeaways</p>
+                        </div>
+                        <div class="defensive-scheme successful">
+                            <h5>Defensive Scheme Analysis</h5>
+                            <div class="scheme-grid">
+                                <div class="scheme-item">
+                                    <h6>Base Formation</h6>
+                                    <p>4-3 base with added 3-4 elements</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Philosophy</h6>
+                                    <p>Chaotic simplicity - simple coverages with complex disguises</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Coverage Style</h6>
+                                    <p>Man coverage heavy, single-high safety looks (<span class="tooltip" title="Single safety deep, allows for 8 defenders in the box">Cover-1</span>, <span class="tooltip" title="Three deep defenders, four underneath">Cover-3</span>, <span class="tooltip" title="Two deep safeties, five underneath">Cover-2</span>)</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Key Features</h6>
+                                    <p>Pre-snap disguises, aggressive takeaway mentality, <span class="tooltip" title="Seattle Seahawks' elite secondary from 2012-2014">Legion of Boom</span> influence</p>
+                                </div>
+                            </div>
+                            <div class="scheme-analysis">
+                                <h6>Scheme Analysis</h6>
+                                <p>Complete overhaul from Nolan system, immediate impact</p>
+                                <div class="scheme-success-badge successful">SUCCESSFUL SCHEME</div>
+                            </div>
+                        </div>
+                        <div class="player-ratings">
+                            <div class="player-card highest">
+                                <h6>Highest Rated Player</h6>
+                                <div class="player-name">Trevon Diggs</div>
+                                <div class="player-position">CB</div>
+                                <div class="pff-grade">89.7 PFF Grade</div>
+                                <div class="player-note">NFL-leading 11 interceptions, All-Pro season, elite ball skills</div>
+                            </div>
+                            <div class="player-card lowest">
+                                <h6>Lowest Rated Player</h6>
+                                <div class="player-name">Jaylon Smith</div>
+                                <div class="player-position">LB</div>
+                                <div class="pff-grade">41.8 PFF Grade</div>
+                                <div class="player-note">Poor coverage skills, missed tackles, eventually released mid-season</div>
+                            </div>
+                        </div>
+                        <div class="key-context">
+                            <h5>Key Context</h5>
+                            <p>Massive turnaround from 2020, Quinn wins Assistant Coach of the Year</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-panel" data-season="2022">
+                    <div class="detail-header">
+                        <div>
+                            <h4>2022 Season</h4>
+                            <div class="rank-badge">#11 Final Rank</div>
+                        </div>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="detail-content">
+                        <div class="coordinator-info">
+                            <h5>Defensive Coordinator</h5>
+                            <div class="coordinator-name">Dan Quinn</div>
+                            <p>Second year implementing his system</p>
+                        </div>
+                        <div class="performance-summary">
+                            <h5>Season Performance</h5>
+                            <p>Above average - 11th in total defense, solid all-around unit</p>
+                        </div>
+                        <div class="defensive-scheme successful">
+                            <h5>Defensive Scheme Analysis</h5>
+                            <div class="scheme-grid">
+                                <div class="scheme-item">
+                                    <h6>Base Formation</h6>
+                                    <p>4-3 with hybrid elements</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Philosophy</h6>
+                                    <p>Building on 2021 success, more balanced approach</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Coverage Style</h6>
+                                    <p>Man coverage emphasis with <span class="tooltip" title="Single safety deep, allows for 8 defenders in the box">Cover-1</span>/<span class="tooltip" title="Three deep defenders, four underneath">Cover-3</span> base</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Key Features</h6>
+                                    <p>System maturation, improved coverage disguises</p>
+                                </div>
+                            </div>
+                            <div class="scheme-analysis">
+                                <h6>Scheme Analysis</h6>
+                                <p>Refined version of 2021 scheme, better balance</p>
+                                <div class="scheme-success-badge successful">SUCCESSFUL SCHEME</div>
+                            </div>
+                        </div>
+                        <div class="player-ratings">
+                            <div class="player-card highest">
+                                <h6>Highest Rated Player</h6>
+                                <div class="player-name">Trevon Diggs</div>
+                                <div class="player-position">CB</div>
+                                <div class="pff-grade">85.4 PFF Grade</div>
+                                <div class="player-note">Still elite despite fewer INTs than 2021, improved overall coverage</div>
+                            </div>
+                            <div class="player-card lowest">
+                                <h6>Lowest Rated Player</h6>
+                                <div class="player-name">Donovan Wilson</div>
+                                <div class="player-position">S</div>
+                                <div class="pff-grade">52.1 PFF Grade</div>
+                                <div class="player-note">Inconsistent tackling, struggled with assignment discipline</div>
+                            </div>
+                        </div>
+                        <div class="key-context">
+                            <h5>Key Context</h5>
+                            <p>Building on 2021 success, more balanced defensive approach</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-panel" data-season="2023">
+                    <div class="detail-header">
+                        <div>
+                            <h4>2023 Season</h4>
+                            <div class="rank-badge">#7 Final Rank</div>
+                        </div>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="detail-content">
+                        <div class="coordinator-info">
+                            <h5>Defensive Coordinator</h5>
+                            <div class="coordinator-name">Dan Quinn</div>
+                            <p>Former Falcons HC, Seahawks DC during Legion of Boom era</p>
+                        </div>
+                        <div class="performance-summary">
+                            <h5>Season Performance</h5>
+                            <p>Excellent - 7th in total defense, 5th in scoring defense (18.5 PPG)</p>
+                        </div>
+                        <div class="defensive-scheme successful">
+                            <h5>Defensive Scheme Analysis</h5>
+                            <div class="scheme-grid">
+                                <div class="scheme-item">
+                                    <h6>Base Formation</h6>
+                                    <p>4-3 with hybrid sub packages</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Philosophy</h6>
+                                    <p>Chaotic simplicity - simple coverages with pre-snap disguises</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Coverage Style</h6>
+                                    <p>Aggressive man-heavy (33.8% man - 3rd highest in NFL)</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Key Features</h6>
+                                    <p>Single-high safety, high blitz rate (30.2%), takeaway focus</p>
+                                </div>
+                            </div>
+                            <div class="scheme-analysis">
+                                <h6>Scheme Analysis</h6>
+                                <p>Peak evolution of Quinn system, optimal player-scheme fit</p>
+                                <div class="scheme-success-badge successful">SUCCESSFUL SCHEME</div>
+                            </div>
+                        </div>
+                        <div class="player-ratings">
+                            <div class="player-card highest">
+                                <h6>Highest Rated Player</h6>
+                                <div class="player-name">Micah Parsons</div>
+                                <div class="player-position">EDGE/LB</div>
+                                <div class="pff-grade">92.8 PFF Grade</div>
+                                <div class="player-note">Dominant season, All-Pro selection, led NFL in multiple pass rush metrics</div>
+                            </div>
+                            <div class="player-card lowest">
+                                <h6>Lowest Rated Player</h6>
+                                <div class="player-name">Leighton Vander Esch</div>
+                                <div class="player-position">LB</div>
+                                <div class="pff-grade">58.3 PFF Grade</div>
+                                <div class="player-note">Injury-plagued season, limited mobility in coverage</div>
+                            </div>
+                        </div>
+                        <div class="key-context">
+                            <h5>Key Context</h5>
+                            <p>Peak performance under Quinn's system, strong takeaway production</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-panel" data-season="2024">
+                    <div class="detail-header">
+                        <div>
+                            <h4>2024 Season</h4>
+                            <div class="rank-badge">#25 Final Rank</div>
+                        </div>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="detail-content">
+                        <div class="coordinator-info">
+                            <h5>Defensive Coordinator</h5>
+                            <div class="coordinator-name">Mike Zimmer</div>
+                            <p>Former Vikings HC (2014-2021), defensive specialist</p>
+                        </div>
+                        <div class="performance-summary">
+                            <h5>Season Performance</h5>
+                            <p>Major disappointment - finished 28th in total yards, 24th in points allowed</p>
+                        </div>
+                        <div class="defensive-scheme average">
+                            <h5>Defensive Scheme Analysis</h5>
+                            <div class="scheme-grid">
+                                <div class="scheme-item">
+                                    <h6>Base Formation</h6>
+                                    <p>4-3 Base</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Philosophy</h6>
+                                    <p>Gap control, disciplined approach</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Coverage Style</h6>
+                                    <p>Balanced (26% man, 70% zone)</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Key Features</h6>
+                                    <p>Bigger linebackers, traditional scheme, less aggressive than Quinn</p>
+                                </div>
+                            </div>
+                            <div class="scheme-analysis">
+                                <h6>Scheme Analysis</h6>
+                                <p>More conservative approach, emphasis on assignment discipline</p>
+                                <div class="scheme-success-badge average">AVERAGE SCHEME</div>
+                            </div>
+                        </div>
+                        <div class="player-ratings">
+                            <div class="player-card highest">
+                                <h6>Highest Rated Player</h6>
+                                <div class="player-name">Micah Parsons</div>
+                                <div class="player-position">EDGE/LB</div>
+                                <div class="pff-grade">90.5 PFF Grade</div>
+                                <div class="player-note">All-Pro level despite team struggles, led team in pressures before trade</div>
+                            </div>
+                            <div class="player-card lowest">
+                                <h6>Lowest Rated Player</h6>
+                                <div class="player-name">Anthony Brown</div>
+                                <div class="player-position">CB</div>
+                                <div class="pff-grade">45.2 PFF Grade</div>
+                                <div class="player-note">Frequent target in coverage, struggled with consistency</div>
+                            </div>
+                        </div>
+                        <div class="key-context">
+                            <h5>Key Context</h5>
+                            <p>Regression year despite talent, led to coordinator change</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-panel" data-season="2025">
+                    <div class="detail-header">
+                        <div>
+                            <h4>2025 Season</h4>
+                            <div class="rank-badge">#32 Current Rank</div>
+                        </div>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="detail-content">
+                        <div class="coordinator-info">
+                            <h5>Defensive Coordinator</h5>
+                            <div class="coordinator-name">Matt Eberflus</div>
+                            <p>Former Bears HC (2022-2024), previously Colts DC (2018-2021)</p>
+                        </div>
+                        <div class="performance-summary">
+                            <h5>Season Performance</h5>
+                            <p>Historic worst - 32nd in total defense, allowing 411.7 yards/game</p>
+                        </div>
+                        <div class="defensive-scheme failed">
+                            <h5>Defensive Scheme Analysis</h5>
+                            <div class="scheme-grid">
+                                <div class="scheme-item">
+                                    <h6>Base Formation</h6>
+                                    <p>4-3 Under attacking front</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Philosophy</h6>
+                                    <p><span class="tooltip" title="Hustle, Intensity, Takeaways, Smart - Eberflus' defensive principles">HITS Principle</span> (Hustle, Intensity, Takeaways, Smart)</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Coverage Style</h6>
+                                    <p>Zone-heavy (87.2% zone - highest in NFL, 7.9% man - lowest in NFL)</p>
+                                </div>
+                                <div class="scheme-item">
+                                    <h6>Key Features</h6>
+                                    <p><span class="tooltip" title="Cover-2 variation with middle linebacker dropping deep between safeties">Tampa 2</span> influence, two deep safeties, simplified one-word play calls</p>
+                                </div>
+                            </div>
+                            <div class="scheme-analysis">
+                                <h6>Scheme Analysis</h6>
+                                <p>Similar to old Rod Marinelli system, complete philosophical change from Quinn</p>
+                                <div class="scheme-success-badge failed">FAILED SCHEME</div>
+                            </div>
+                        </div>
+                        <div class="player-ratings">
+                            <div class="player-card highest">
+                                <h6>Highest Rated Player</h6>
+                                <div class="player-name">Donovan Ezeiruaku</div>
+                                <div class="player-position">EDGE/DE</div>
+                                <div class="pff-grade">92.1 PFF Grade</div>
+                                <div class="player-note">Rookie, only defender to grade above 65 in recent games</div>
+                            </div>
+                            <div class="player-card lowest">
+                                <h6>Lowest Rated Player</h6>
+                                <div class="player-name">Osa Odighizuwa</div>
+                                <div class="player-position">DT</div>
+                                <div class="pff-grade">33.5 PFF Grade</div>
+                                <div class="player-note">Struggling in run defense, significant regression from previous seasons</div>
+                            </div>
+                        </div>
+                        <div class="key-context">
+                            <h5>Key Context</h5>
+                            <p>Defense on pace to set NFL records for futility under new coordinator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scheme-comparison-section">
+            <h3>Defensive Scheme Evolution &amp; Impact Analysis</h3>
+            <div class="scheme-overview">
+                <p>Understanding how different defensive coordinators' philosophies directly impacted the Cowboys' weekly rankings reveals the critical importance of scheme-player fit in NFL success.</p>
+            </div>
+            
+            <div class="scheme-charts">
+                <div class="chart-row">
+                    <div class="coverage-chart">
+                        <h4>Coverage Philosophy by Coordinator</h4>
+                        <canvas id="coverageChart" width="400" height="300"></canvas>
+                    </div>
+                    <div class="success-chart">
+                        <h4>Scheme Success vs. Final Rankings</h4>
+                        <canvas id="successChart" width="400" height="300"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coordinator-timeline">
+                <h4>Coordinator Timeline &amp; Philosophy Changes</h4>
+                <div class="timeline">
+                    <div class="timeline-item failed">
+                        <div class="timeline-year">2020</div>
+                        <div class="timeline-content">
+                            <h5>Mike Nolan Era</h5>
+                            <p><strong>Philosophy:</strong> Overly complex multiple front system</p>
+                            <p><strong>Result:</strong> #23 ranking, worst defense in franchise history</p>
+                            <p><strong>Issue:</strong> Players couldn't execute complex assignments</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item successful">
+                        <div class="timeline-year">2021-2023</div>
+                        <div class="timeline-content">
+                            <h5>Dan Quinn Era</h5>
+                            <p><strong>Philosophy:</strong> "Chaotic Simplicity" - simple calls, complex disguises</p>
+                            <p><strong>Result:</strong> #7, #11, #7 rankings - dramatic improvement</p>
+                            <p><strong>Success:</strong> Man-heavy coverage maximized talent</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item average">
+                        <div class="timeline-year">2024</div>
+                        <div class="timeline-content">
+                            <h5>Mike Zimmer Era</h5>
+                            <p><strong>Philosophy:</strong> Traditional gap control, balanced coverage</p>
+                            <p><strong>Result:</strong> #25 ranking - significant regression</p>
+                            <p><strong>Issue:</strong> More conservative, less aggressive than Quinn</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item failed">
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-content">
+                            <h5>Matt Eberflus Era</h5>
+                            <p><strong>Philosophy:</strong> Zone-heavy Tampa 2 influence</p>
+                            <p><strong>Result:</strong> #32 ranking - historic failure</p>
+                            <p><strong>Crisis:</strong> 87.2% zone coverage doesn't fit personnel</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scheme-insights">
+                <h4>Key Insights: Why Schemes Failed or Succeeded</h4>
+                <div class="insights-grid">
+                    <div class="insight-card complexity">
+                        <h5>🔴 Complexity Kills</h5>
+                        <p>Both Nolan (2020) and Eberflus (2025) implemented overly complex systems that players couldn't execute consistently. Complex ≠ Better.</p>
+                    </div>
+                    <div class="insight-card personnel">
+                        <h5>🟢 Personnel Fit Matters</h5>
+                        <p>Quinn's success came from maximizing existing talent. His man-heavy coverage suited Diggs and aggressive pass rushers perfectly.</p>
+                    </div>
+                    <div class="insight-card philosophy">
+                        <h5>🟡 Philosophy Transitions</h5>
+                        <p>Dramatic philosophical changes (man to zone, aggressive to conservative) require different personnel types and create adjustment periods.</p>
+                    </div>
+                    <div class="insight-card execution">
+                        <h5>🔵 Simple Execution</h5>
+                        <p>Quinn's "chaotic simplicity" - simple base concepts with pre-snap disguises - allowed players to play fast and aggressive.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h3>Understanding NFL Defensive Rankings</h3>
+            <p>Rankings are based on total yards allowed per game. Teams are ranked 1-32, where:</p>
+            <ul>
+                <li><strong>Rank 1-10:</strong> Elite/Top-tier defense</li>
+                <li><strong>Rank 11-20:</strong> Above average to average defense</li>
+                <li><strong>Rank 21-32:</strong> Below average to poor defense</li>
+            </ul>
+            <p class="warning"><strong>2025 Warning:</strong> The Cowboys' current #32 ranking represents historically poor defensive performance.</p>
+        </div>
+    </div>
+
+    <!-- Tooltip functionality -->
+    <div id="tooltip" class="tooltip-popup"></div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
